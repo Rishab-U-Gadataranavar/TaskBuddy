@@ -32,8 +32,8 @@ const deleteTask = (index) => {
 
   return (
     <div >
-      <h1>Task Buddy</h1>
-      <h4><i>the friendly task manager</i></h4>
+      <h1>TaskBuddy</h1>
+      <h4><i>your friendly task manager</i></h4>
       <Taskform addTask={addTask} />
       <Tasklist tasks={tasks} 
       updateTask={updateTask}
