@@ -33,7 +33,7 @@ const deleteTask = (index) => {
   return (
     <div >
       <h1>TaskBuddy</h1>
-      <h4><i>your friendly task manager</i></h4>
+      <h4><i>your frgit commit -m "finalCommitiendly task manager</i></h4>
       <Taskform addTask={addTask} />
       <Tasklist tasks={tasks} 
       updateTask={updateTask}
